@@ -111,15 +111,15 @@ Gezeichnet habe ich in FigJam und die drei Rahmen als PNG exportiert.
 
 ### Flussdiagramm
 
-![Flussdiagramm](flussdiagramm.png)
+![Flussdiagramm](img/flussdiagramm.png)
 
 ### Swimlane mit System-Bahn
 
-![Swimlane mit System-Bahn](swimlane.png)
+![Swimlane mit System-Bahn](img/swimlane.png)
 
 ### Entscheidungsbaum
 
-![Entscheidungsbaum](entscheidungsbaum.png)
+![Entscheidungsbaum](img/entscheidungsbaum.png)
 
 **Rollen und Bahnen**
 
