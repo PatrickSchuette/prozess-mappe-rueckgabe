@@ -107,7 +107,7 @@ Eine Automatisierung rechnet sich hier nur, wenn die Inhaberin festlegt, ab wann
 
 ## 4 · Diagramme
 
-Gezeichnet habe ich in FigJam und die drei Rahmen als PNG exportiert.
+Die Diagramme sind in FigJam bearbeitbar: [Figma-Board „Onlineshop Rückgabe“](https://www.figma.com/board/pZhP6wrWvbzhNi7jQL3kzC/Onlineshop-R%C3%BCckgabe?node-id=0-1)
 
 ### Flussdiagramm
 
